@@ -1,102 +1,120 @@
-# 🚗 Vehicle Repair Service Platform
+# 🚗 AutoCare
 
-## 📌 Overview
-A modern, fully responsive **vehicle repair service platform** built with **React.js, TypeScript, and Tailwind CSS**. It features a **dark-themed UI with neon accents**, allowing users to **find mechanics, check pricing, request emergency assistance, and track service history**. With **smooth animations, a multilingual chatbot, and secure payments**, the platform ensures a **seamless and efficient user experience** for quick and reliable roadside assistance.
+[![GitHub Repo stars](https://img.shields.io/github/stars/SQUADRON-LEADER/AutoCare?style=for-the-badge)](https://github.com/SQUADRON-LEADER/AutoCare/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/SQUADRON-LEADER/AutoCare?style=for-the-badge)](https://github.com/SQUADRON-LEADER/AutoCare/network/members)
+[![Issues](https://img.shields.io/github/issues/SQUADRON-LEADER/AutoCare?style=for-the-badge)](https://github.com/SQUADRON-LEADER/AutoCare/issues)
+[![License](https://img.shields.io/github/license/SQUADRON-LEADER/AutoCare?style=for-the-badge)](https://github.com/SQUADRON-LEADER/AutoCare/blob/main/LICENSE)
+[![Made with ❤️](https://img.shields.io/badge/Made%20with-%E2%9D%A4-red?style=for-the-badge)]()
 
-## 🎨 Tech Stack
-- **Frontend:** React.js, TypeScript, Tailwind CSS
-- **UI Animations:** Framer Motion
-- **State Management:** React Context API / Zustand
-- **Maps & Location:** Google Maps API (Optional)
-- **Payment Integration:** Razorpay, Stripe, Google Pay, Apple Pay
-- **Authentication:** OAuth 2.0, Email & Password
-- **Hosting:** Vercel
+---
 
-## 🚀 Features
-### 🔝 Navbar & Navigation
-- **Sticky Navigation Bar** with dropdown menu
-- **Dynamic hover effects & animations**
-- **Quick access to Pricing, Services, and Emergency SOS**
+## 📌 About AutoCare
 
-### 🏠 Hero Section
-- **“Find a Mechanic Now” CTA button**
-- **Background animation & smooth UI transitions**
+AutoCare is a smart platform designed to help users manage vehicle maintenance, schedule services, track repairs, and connect with nearby service providers easily and efficiently.
 
-### 🔎 Find a Mechanic
-- **Search mechanics by location & service type**
-- **Modern card-based UI with glowing highlights**
+---
 
-### 💳 Pricing & Payments
-- **Transparent pricing page with flexible plans**
-- **Secure payments via Razorpay, Stripe, Google Pay, Apple Pay**
+## 🛠 Features
 
-### 🆘 Emergency SOS
-- **Floating, high-visibility emergency button**
-- **One-tap mechanic dispatch feature**
+* 🚘 Vehicle service and maintenance tracking
+* 🔧 Nearby garage and mechanic locator
+* 📅 Service reminders and scheduling
+* 📊 Repair history management
+* 🔐 Secure user authentication
 
-### 💬 Multilingual Chatbot
-- **AI-powered chatbot with multi-language support**
-- **Live assistant for customer queries**
+---
 
-### 📞 Contact & Help Desk
-- **FAQs, email, and phone support**
-- **Help center with troubleshooting guides**
+## 📁 Screenshots
 
-## 📂 Project Structure
+*Add screenshots of your application here*
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+Make sure you have the following installed:
+
+* Git
+* Node.js (if applicable)
+* Web Browser
+
+---
+
+### 📦 Installation
+
+```bash
+git clone https://github.com/SQUADRON-LEADER/AutoCare.git
+cd AutoCare
+# install dependencies if any
 ```
-├── src
-│   ├── components  # Reusable UI components
-│   ├── pages       # Application pages (Home, Pricing, SOS, etc.)
-│   ├── assets      # Images, icons, and static assets
-│   ├── styles      # Global styles & Tailwind configurations
-│   ├── utils       # Helper functions & constants
-│   ├── hooks       # Custom React hooks
-│   └── App.tsx     # Main app entry point
+
+---
+
+## ▶️ Usage
+
+1. Open the project folder
+2. Run the application (or open index.html)
+3. Register/Login
+4. Start managing your vehicle services
+
+```bash
+# example
+npm start
 ```
-## 🖼 **Screenshots**  
 
-### **🔍 Homepage**
-![Screenshot 2025-03-12 113730](https://github.com/user-attachments/assets/4dd6a24a-900e-4535-a4ff-fd520f791073)
+---
 
+## 🧪 Testing
 
-### **🛠 Find a Mechanic Page**
-![Screenshot 2025-03-12 113755](https://github.com/user-attachments/assets/71de370e-a886-4dad-bdae-291c35599d4b)
+```bash
+# run tests if available
+npm test
+```
 
+---
 
-### **🆘 Emergency SOS Feature**
-![Screenshot 2025-03-12 113812](https://github.com/user-attachments/assets/0ac25f23-d675-4c61-90ba-15a46dc646c9)
+## 🏗 Tech Stack
 
+* Frontend: HTML, CSS, JavaScript / React
+* Backend: Node.js / Firebase / Supabase
+* Database: MongoDB / Firebase
+* Tools: Git, GitHub
 
-## 🔧 Installation & Setup
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/yourusername/vehicle-repair-platform.git
-   cd vehicle-repair-platform
-   ```
-2. **Install dependencies**
-   ```bash
-   npm install
-   ```
-3. **Start the development server**
-   ```bash
-   npm run dev
-   ```
-4. **Deploy on Vercel** (Optional)
-   ```bash
-   vercel --prod
-   ```
-
-## 📜 License
-This project is licensed under the **MIT License**.
+---
 
 ## 🤝 Contributing
-Contributions are welcome! Please follow these steps:
-1. Fork the repository.
-2. Create a new branch (`feature-branch`).
-3. Commit your changes.
-4. Open a Pull Request.
 
-## 📬 Contact
-For questions or suggestions, feel free to reach out:
-- **Email:** support@vehiclerepair.com
-- **GitHub Issues:** [Open an issue](https://github.com/yourusername/vehicle-repair-platform/issues)
+Contributions are welcome!
+
+1. Fork the repository
+2. Create a new branch (`git checkout -b feature-name`)
+3. Commit your changes
+4. Push to your branch
+5. Open a Pull Request
+
+---
+
+## 📝 License
+
+This project is licensed under the MIT License. See the LICENSE file for more details.
+
+---
+
+## 🌟 Acknowledgements
+
+* Thanks to all contributors
+* Open Source Community
+* Inspired by real-world vehicle service platforms
+
+---
+
+## 👥 Contributors
+
+* [https://github.com/SQUADRON-LEADER](https://github.com/SQUADRON-LEADER)
+* [https://github.com/hk4519](https://github.com/hk4519)
+
+---
+
+Feel free to reach out through GitHub for any queries or collaboration.
