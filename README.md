@@ -118,3 +118,90 @@ This project is licensed under the MIT License. See the LICENSE file for more de
 ---
 
 Feel free to reach out through GitHub for any queries or collaboration.
+
+---
+
+## 🗺 Project Roadmap
+
+### Phase 1 – Planning & Design
+
+* Requirement analysis
+* UI/UX wireframes
+* Technology selection
+
+### Phase 2 – Development
+
+* Frontend implementation
+* Backend integration
+* Database setup
+* Authentication system
+
+### Phase 3 – Testing & Deployment
+
+* Bug fixing
+* Performance testing
+* Cloud deployment
+* User feedback collection
+
+---
+
+## 🏛 System Architecture
+
+The AutoCare system follows a modular architecture:
+
+* User Interface Layer (Frontend)
+* Application Logic Layer (Backend)
+* Database Layer
+* API & Services Layer
+
+This structure ensures scalability, maintainability, and security.
+
+---
+
+## ☁️ Deployment
+
+You can deploy this project using platforms like:
+
+* Vercel (Frontend)
+* Netlify
+* Firebase Hosting
+* Render / Railway (Backend)
+
+### Example Deployment Steps
+
+```bash
+npm run build
+# upload build files to hosting platform
+```
+
+---
+
+## ❓ FAQ
+
+### Q1: Is AutoCare free to use?
+
+Yes, this project is open-source and free for personal and educational use.
+
+### Q2: Can I contribute?
+
+Absolutely! Feel free to fork and submit pull requests.
+
+### Q3: Can this be used commercially?
+
+Yes, under the MIT License, commercial use is allowed.
+
+---
+
+## 📈 Future Enhancements
+
+* AI-based service recommendations
+* In-app payments
+* GPS-based live tracking
+* Mobile application version
+* Multi-language support
+
+---
+
+## 🏆 Project Status
+
+🚧 Currently under active development. New features and improvements are being added regularly.
